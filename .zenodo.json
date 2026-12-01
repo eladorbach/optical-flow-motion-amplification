@@ -1,0 +1,23 @@
+{
+  "title": "Optical Flow Motion Amplification",
+  "description": "Real time motion amplification using high speed monochrome imaging, optical flow and localized image warping. Developed on NVIDIA Jetson AGX Xavier with a Sony IMX252 camera.",
+  "creators": [
+    {
+      "name": "Orbach, Elad",
+      "orcid": "0009-0001-5481-9359",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "upload_type": "software",
+  "license": "mit",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": [
+    "Computational imaging",
+    "Optical flow",
+    "Motion amplification",
+    "Computer vision",
+    "IMX252",
+    "Jetson AGX Xavier"
+  ]
+}
