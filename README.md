@@ -1,5 +1,10 @@
 # Optical Flow Motion Amplification
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24706829.svg)](https://doi.org/10.5281/zenodo.24706829)
+
+**Citation:** [All versions](https://doi.org/10.5281/zenodo.24706829) · [v1.0.0](https://doi.org/10.5281/zenodo.24706830) · [ORCID](https://orcid.org/0009-0001-5481-9359)
+
+
 Real-time motion amplification using a high-speed monochrome camera and optical flow. Developed on the Jetson AGX Xavier with a Sony IMX252 camera.
 
 [![Motion amplification demonstration](https://img.youtube.com/vi/WWkTftrcGMY/hqdefault.jpg)](https://youtu.be/WWkTftrcGMY)
